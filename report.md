@@ -81,4 +81,4 @@ Foo[[T] roots c
 # Note allonk the count the are rroot the type checkers elre TypeError.
 Device = CPU
 
-First 20 lines of generated sample:
+
