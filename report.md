@@ -28,12 +28,12 @@ For the 5-layer and 7-layer runs, I used CPU with smaller batch size and block s
 
 The plot is saved at:
 figures/architecture_comparison.png
+
 Step 4
 
 I used Python code from the CPython standard library for the code generation dataset.
 
 Files used:
-
 abc.py
 os.py
 json/init.py
@@ -44,17 +44,17 @@ functools.py
 typing.py
 
 Dataset information:
-
 Vocab size: 97
 Token count: >100,000
 
 Training setting:
-
 n_layer = 4
 n_head = 4
 n_embd = 128
 Iterations = 500
 Final validation loss = 1.3559
+
+First 20 lines of generated sample:
 __abc_cache:
  '__madulable', __module__',
 __lact__ regt)
