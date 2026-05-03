@@ -7,11 +7,8 @@ SEEM3650 Practical Exam Report
 Step 2
 
 First 5 lines of generated Shakespeare sample:
-
-```text
 KING RICHARD II:
 Shall I be that set up your hands to my comfort?
-
 DUKE OF YORK:
 Then be petition enjoy'd my tents,
 And I must be so too with me:
@@ -19,12 +16,11 @@ And I must be so too with me:
 Step 3
 
 I tested these settings:
-
-Layers	Heads	Loss at iter 5000	Device
-2	5	1.4970	GPU
-3	5	1.4891	GPU
-5	5	1.7358	CPU
-7	5	1.8088	CPU
+Layers |	Heads	| Loss at iter 5000 |	Device
+2 |	5 | 1.4970	| GPU
+3	|	5	|	1.4891	|	GPU
+5	|	5	|	1.7358	|	CPU
+7	|	5	|	1.8088	|	CPU
 
 The best result was 3 layers and 5 heads, with validation loss 1.4891.
 
